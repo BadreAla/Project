@@ -1,0 +1,6 @@
+# GUI Requirements for Security Testing Suite
+Flask==2.3.3
+requests==2.31.0
+
+# Note: tkinter is included with Python standard library
+# No additional GUI framework installation required
